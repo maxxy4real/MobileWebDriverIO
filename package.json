@@ -15,7 +15,7 @@
     "appium": "^1.15.1",
     "chai": "^4.2.0",
     "del": "^5.1.0",
-    "mocha": "^6.1.4",
+    "mocha": "^11.7.5",
     "selenium-standalone": "^6.15.3",
     "surge": "^0.21.3",
     "wdio-allure-reporter": "^0.5.0",
